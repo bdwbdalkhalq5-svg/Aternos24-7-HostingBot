@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "SMP-GG-SERVER.aternos.me",
+    "port": 56651,
     "version": "",
     "try-creative": false
   },
